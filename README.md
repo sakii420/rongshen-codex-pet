@@ -1,19 +1,62 @@
 # 瘤子荣神 · Codex 桌宠
 
-[下载桌宠安装包](https://github.com/sakii420/rongshen-codex-pet/releases/latest/download/rongshen.zip) · [下载交互预览](https://github.com/sakii420/rongshen-codex-pet/raw/refs/heads/main/preview.html)
+这只桌宠的原型是抖音《无畏契约》主播**荣誉**，粉丝们都叫他**荣神**。
 
-往左拖，荣神静步单摸。往右拖，他抱着钱包跑路。接到任务就架狙，等你查看结果时，他会倚着大狙亮出 **ACE**。
+荣神玩尚勃勒，最有节目效果的就是那套「三发猎头」瘤子打法。别人起长枪，他给金牌猎头买三发子弹，揣着钱包就去静步单摸。三发打完怎么办？那就得看地上有没有好心人送来的枪了。
 
-![荣神桌宠的九组动作预览](./preview.gif)
+江湖人称**「国服第一尚勃勒」**、**「上神话次数最多之人」**。至于为什么能上这么多次神话，懂的都懂。
 
-## 安装
+## 怎么逗荣神
 
-1. 下载并解压 [rongshen.zip](https://github.com/sakii420/rongshen-codex-pet/releases/latest/download/rongshen.zip)。
-2. 将解压出的 `rongshen` 文件夹放进 Codex 的 `pets` 目录。Windows 默认路径为 `%USERPROFILE%\.codex\pets\`，macOS 默认路径为 `~/.codex/pets/`。使用自定义 `CODEX_HOME` 时，请放在该目录下的 `pets` 文件夹中。
-3. 确认 `pets/rongshen/` 下直接包含 `pet.json` 和 `spritesheet.webp`。在支持本地自定义桌宠的 Codex 桌面端选择「瘤子荣神」。如果列表没有刷新，重新打开客户端。
+| 你的操作 | 荣神的反应 |
+| --- | --- |
+| 拽着荣神往左走 | 猫着腰，手指往嘴边一竖，静步单摸。 |
+| 拽着荣神往右走 | 抱紧钱包，大脚步开跑。 |
+| 把鼠标停在荣神身上 | 高兴得张开双手，原地起跳。 |
+| 给 Codex 派个活 | 单膝跪地，掏出「高级望远镜」孤高火力，替你放哨。 |
+| 任务完成，结果等你查看 | 把大狙往地上一杵，交叉双腿往上一靠，头顶亮出 **ACE**。 |
 
-## 预览
+平时，荣神还会跟着鼠标转头。等你确认操作时，他会盘腿托腮。任务失败时，他就抱着耳机红温。动作何时触发、播放多久，由 Codex 客户端控制。
 
-用浏览器打开下载的 `preview.html`，可以暂停或播放九组动作，移动鼠标还能体验 16 个方向的视线跟随。实际动作由客户端状态触发，播放时长以客户端为准。
+## 安装方式
 
-本作品为粉丝创作，采用 Codex V2 桌宠格式。
+### 方式一 · Codex 一键安装
+
+在要安装桌宠的电脑上打开 Codex，把下面这段话复制到对话框，直接发送。
+
+```text
+请帮我安装这个仓库里的「瘤子荣神」桌宠。
+https://github.com/sakii420/rongshen-codex-pet
+下载最新 Release 的 rongshen.zip，解压后把 rongshen 文件夹安装到本机 Codex 的 pets 目录。
+优先使用 CODEX_HOME，未设置时使用用户主目录下的 .codex。
+已有同名桌宠请先备份。安装后检查 pet.json 和 spritesheet.webp 是否齐全，并告诉我怎么启用。
+```
+
+### 方式二 · 手动安装
+
+1. [下载 rongshen.zip](https://github.com/sakii420/rongshen-codex-pet/releases/latest/download/rongshen.zip)，解压后找到里面的 `rongshen` 文件夹。
+2. 将整个 `rongshen` 文件夹复制到下方对应的目录。如果没有 `pets` 文件夹，先新建一个。
+
+   | 系统 | 默认目录 |
+   | --- | --- |
+   | Windows | `%USERPROFILE%\.codex\pets\` |
+   | macOS | `~/.codex/pets/` |
+
+   如果设置了 `CODEX_HOME`，请使用该目录下的 `pets` 文件夹。
+
+3. 确认文件结构如下，避免多套一层 `rongshen` 文件夹。
+
+   ```text
+   pets/
+   └── rongshen/
+       ├── pet.json
+       └── spritesheet.webp
+   ```
+
+### 启用桌宠
+
+安装完成后，在支持本地自定义桌宠的 Codex 桌面端打开桌宠列表，选择**「瘤子荣神」**。如果列表还没刷新，退出并重新打开客户端。
+
+---
+
+粉丝自制作品 · Codex V2 桌宠 · 9 组动作 · 16 个视线方向
