@@ -1,0 +1,11 @@
+Petex
+Copyright 2026 iebb
+
+Licensed under the Apache License, Version 2.0.
+Imported pet artwork is owned by its respective authors and is not included in this repository.
+
+Third-party modification: Rongshen Petex Patch 1.0 for Windows.
+Changes app/desktop.cjs (DPI-stable movement) and app/renderer/pet.js
+(gaze and directional dragging). Adds the separately provided Rongshen
+artwork as app/renderer/rongshen-v2.webp. Petex's software license does
+not grant rights to the artwork. This is not an official Petex release.
