@@ -1,6 +1,19 @@
 # 瘤子荣神桌宠 · Codex / Petex
 
-原型是抖音《无畏契约》主播 **荣誉**，粉丝们喊他 **荣神**。江湖人称「国服第一尚勃勒」「上神话次数最多之人」。
+## 没有 Codex？从这里开始
+
+**只需下载两个文件，就能让荣神在桌面上跑起来。**
+
+1. **[下载 Petex 本体（Windows x64 · 1.1.23）](https://github.com/iebb/petex/releases/download/v1.1.23/Petex-1.1.23-win-x64.exe)**，双击安装后打开 Petex。用 Mac 的朋友请到 [Petex 发布页](https://github.com/iebb/petex/releases/tag/v1.1.23) 选择对应的 Mac 版本。
+2. **[下载荣神桌宠（rongshen-petex.zip）](https://github.com/sakii420/rongshen-codex-pet/releases/latest/download/rongshen-petex.zip)**，**不用解压**。
+3. 打开 Petex 设置，点宠物列表下方的 **导入文件**，选中刚下载的 `rongshen-petex.zip`。
+4. 选中 **瘤子荣神 · Petex 专用版**，打开 **动画**，点 **完成**。试着往左拖，荣神就会静步单摸，往右拖就大脚步跑。
+
+想让荣神跟着鼠标转头，或解决越拖越大的问题？Windows x64 用户可以再装[互动补丁](#patch)。已有 Codex 的朋友可以直接看 [Codex 版安装](#codex)。
+
+## 认识荣神
+
+这只桌宠的原型是抖音《无畏契约》主播 **荣誉**，粉丝们喊他 **荣神**。江湖人称「国服第一尚勃勒」「上神话次数最多之人」。
 
 荣神那套「三发猎头」瘤子打法，讲究一个精打细算。队友起长枪，他给金牌猎头买三发子弹，揣着钱包就去静步单摸。三发打完怎么办？那就看地上有没有好心人送来的枪了。
 
